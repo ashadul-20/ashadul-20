@@ -26,9 +26,11 @@ I'm a CS student and self-directed developer who builds practical, real-world to
 
 A Chrome extension (Manifest V3) that adds visible **−10 / +10 second** skip buttons directly to the YouTube desktop video player — filling a gap YouTube doesn't natively offer, unlike some other streaming platforms. Built primarily with JavaScript.
 
-**[WOW](https://github.com/ashadul-20/WOW)**
+**[BriefReady](https://github.com/ashadul-20/BriefReady)**
 
-A scroll-animation showcase project focused on bringing web pages to life through smooth, scroll-triggered effects. WOW explores how motion and timing on scroll can make a static page feel dynamic and interactive, built with HTML and CSS-driven animation techniques.
+An AI-assisted tool that turns client requests and multi-message conversations into structured, evidence-linked project briefs before development begins. Every requirement is tied to verbatim client wording, and unclear, missing, or conflicting details are flagged instead of guessed. Built with React, Vite, Tailwind CSS, Netlify Functions, and Google Gemini.
+
+🔗 [Live demo](https://briefready2021.netlify.app/)
 
 ---
 
