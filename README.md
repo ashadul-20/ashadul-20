@@ -26,11 +26,14 @@ I'm a CS student and self-directed developer who builds practical, real-world to
 
 A Chrome extension (Manifest V3) that adds visible **−10 / +10 second** skip buttons directly to the YouTube desktop video player — filling a gap YouTube doesn't natively offer, unlike some other streaming platforms. Built primarily with JavaScript.
 
-**[BriefReady](https://github.com/ashadul-20/BriefReady)**
+### [BriefReady — AI-Assisted Project Brief Generator](https://github.com/ashadul-20/BriefReady)
 
-An AI-assisted tool that turns client requests and multi-message conversations into structured, evidence-linked project briefs before development begins. Every requirement is tied to verbatim client wording, and unclear, missing, or conflicting details are flagged instead of guessed. Built with React, Vite, Tailwind CSS, Netlify Functions, and Google Gemini.
+A web application that turns client requests and multi-message conversations into structured, editable project briefs. It helps freelancers and developers identify unclear requirements, missing details, conflicting instructions, and decisions that need client confirmation before development begins.
 
-🔗 [Live demo](https://briefready2021.netlify.app/)
+- **Key features:** Conversation analysis, evidence-linked requirements, clarification questions, client review links, and multi-project workspace.
+- **AI integration:** Google Gemini with a deterministic fallback when the API is unavailable.
+- **Tech stack:** React, Vite, JavaScript, Netlify Functions, Netlify Blobs, and Google Gemini.
+- **Live demo:** [briefready2021.netlify.app](https://briefready2021.netlify.app/)
 
 ---
 
